@@ -1,0 +1,2 @@
+1. Whatever I do, DO NOT FUCK UP THE PGBACKREST BACKUP REPOSITORIES. It is basically required to initialize new database replica instances.
+> Especially if I've managed to corrupt the replica data. Or it's been offline long enough to be too far behind to be able to catch up and needs to be blown away and re-initialized.
